@@ -1,0 +1,13 @@
+use transitspan;
+
+fn main() {
+    let sent = [0, 10, 20];
+    let arrived = [4, 18, 22];
+    let result = transitspan_profile(sent, arrived);
+    if len(result) == 0 { println!("invalid"); return; }
+    let mut i = 0;
+    while i < len(result) {
+        println!(at(result, i));
+        i += 1;
+    }
+}
